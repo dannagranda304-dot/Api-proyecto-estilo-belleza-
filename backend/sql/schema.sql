@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS estilo_belleza CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE estilo_belleza;
+
+CREATE TABLE IF NOT EXISTS usuarios (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(100) NOT NULL,
+  email VARCHAR(150) NOT NULL UNIQUE,
+  password VARCHAR(255) NOT NULL,
+  rol ENUM('usuario', 'admin') NOT NULL DEFAULT 'usuario',
+  creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
