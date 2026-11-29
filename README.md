@@ -258,4 +258,10 @@ Incluye el frontend, la carpeta backend, ambos package-lock.json, el SQL y el RE
 
 El frontend y el backend compilaron correctamente. Se ejecutaron las 13 pruebas de la guía y se ampliaron a 35 peticiones HTTP, además de comprobar el hash bcrypt y dos registros simultáneos del mismo correo. Las pruebas utilizaron MariaDB 11.8, compatible con el protocolo MySQL y habitual en entornos como XAMPP.
 
-La comprobación automatizada del navegador quedó pendiente porque el entorno bloquea los sockets que requiere Chromium. El recorrido manual del apartado 6 permite comprobar los formularios en el equipo de ejecución.
+La ejecución manual en el equipo local verificó registro, login, edición, eliminación y permisos. Las pruebas automatizadas de componentes se ejecutan con React Testing Library y jsdom.
+
+## Pruebas unitarias de la evidencia GA8
+
+Esta versión incorpora 65 pruebas unitarias en seis archivos. Para reproducirlas, instalar las dependencias de la raíz y de backend y ejecutar npm.cmd test desde la raíz. La configuración y el detalle de aislamiento están en tests/README.md.
+
+Los resultados de ejecución se conservan en tests/resultados.txt y tests/resultados.json. Las compilaciones verificadas se registran en tests/compilacion-frontend.txt y tests/compilacion-backend.txt. Los dobles de la base y de la API permiten comprobar unidades sin modificar cuentas reales. La integración con MySQL y los permisos se comprobaron adicionalmente desde la interfaz y PowerShell.

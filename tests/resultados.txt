@@ -1,0 +1,80 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> estilo-y-belleza-react@1.0.0 test
+> vitest run --reporter=verbose --reporter=json --outputFile=tests/resultados.json
+
+
+ RUN  v3.2.7 /workspace/scratch/7e31305c89a1/revision_final/proyecto/estilo-belleza-react-main
+
+ ✓ tests/backend/rutas.test.js > Registro y login > registra correo normalizado con hash y rol usuario 12ms
+ ✓ tests/backend/rutas.test.js > Registro y login > rechaza correo repetido 1ms
+ ✓ tests/backend/rutas.test.js > Registro y login > rechaza registro incompleto antes de consultar la base 2ms
+ ✓ tests/backend/rutas.test.js > Registro y login > rechaza login incorrecto 1ms
+ ✓ tests/backend/rutas.test.js > Registro y login > devuelve token y excluye hash en login correcto 2ms
+ ✓ tests/backend/rutas.test.js > Usuarios y permisos > rechaza consulta de sesión sin autenticación 1ms
+ ✓ tests/backend/rutas.test.js > Usuarios y permisos > devuelve datos de la sesión válida 1ms
+ ✓ tests/backend/rutas.test.js > Usuarios y permisos > lista cuentas con campos públicos 1ms
+ ✓ tests/backend/rutas.test.js > Usuarios y permisos > devuelve 404 al consultar una cuenta ausente 1ms
+ ✓ tests/backend/rutas.test.js > Usuarios y permisos > permite actualizar nombre propio 1ms
+ ✓ tests/backend/rutas.test.js > Usuarios y permisos > impide actualizar otra cuenta 1ms
+ ✓ tests/backend/rutas.test.js > Usuarios y permisos > impide eliminar otra cuenta 1ms
+ ✓ tests/backend/rutas.test.js > Usuarios y permisos > permite que administrador elimine otra cuenta 1ms
+ ✓ tests/backend/rutas.test.js > Usuarios y permisos > devuelve 404 al eliminar una cuenta ausente como admin 0ms
+ ✓ tests/backend/rutas.test.js > Diagnóstico > health devuelve estado y fecha 1ms
+ ✓ tests/backend/rutas.test.js > Diagnóstico > POST health devuelve el cuerpo recibido 1ms
+ ✓ tests/backend/rutas.test.js > Diagnóstico > db-test devuelve el resultado de la consulta 1ms
+ ✓ tests/backend/autenticacion.test.js > bcrypt y sesión JWT > genera hash y valida la contraseña original 295ms
+ ✓ tests/backend/autenticacion.test.js > bcrypt y sesión JWT > valida un token sin incluir contraseña 7ms
+ ✓ tests/backend/autenticacion.test.js > bcrypt y sesión JWT > rechaza ausencia de token 1ms
+ ✓ tests/backend/autenticacion.test.js > bcrypt y sesión JWT > rechaza firma alterada 1ms
+ ✓ tests/backend/autenticacion.test.js > bcrypt y sesión JWT > rechaza token vencido 2ms
+ ✓ tests/backend/autenticacion.test.js > bcrypt y sesión JWT > rechaza cuenta eliminada aunque el token tenga firma válida 2ms
+ ✓ tests/backend/autenticacion.test.js > bcrypt y sesión JWT > usa el rol actual consultado en la base de datos 1ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > acepta un nombre válido 2ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > rechaza nombre inválido   0ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > rechaza nombre inválido ab 0ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > rechaza nombre inválido xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 0ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > rechaza nombre inválido 25 0ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > acepta correo con espacios exteriores 0ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > rechaza correo inválido correo 0ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > rechaza correo inválido @example.com 0ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > rechaza correo inválido 12 0ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > acepta contraseña mínima de seis caracteres 0ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > rechaza contraseña corta 0ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > rechaza más de 72 bytes UTF8 0ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > lee un objeto JSON 6ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > rechaza un arreglo JSON 2ms
+ ✓ tests/backend/validaciones.test.js > Validaciones del backend > convierte un correo duplicado en 409 1ms
+ ✓ tests/frontend/modulos.test.jsx > Clientes y formulario > guarda los datos capturados 122ms
+ ✓ tests/frontend/modulos.test.jsx > Clientes y formulario > filtra clientes por texto 13ms
+ ✓ tests/frontend/modulos.test.jsx > Clientes y formulario > elimina un cliente cuando se confirma 18ms
+ ✓ tests/frontend/modulos.test.jsx > CRUD local de Empleados > agrega un registro con identificador 23ms
+ ✓ tests/frontend/modulos.test.jsx > CRUD local de Empleados > actualiza conservando el identificador 39ms
+ ✓ tests/frontend/acceso.test.jsx > Acceso y navegación > Login muestra error de credenciales 148ms
+ ✓ tests/frontend/acceso.test.jsx > Acceso y navegación > Login conserva token y entrega la cuenta autenticada 21ms
+ ✓ tests/frontend/acceso.test.jsx > Acceso y navegación > Registro rechaza confirmación diferente antes de llamar API 36ms
+ ✓ tests/frontend/acceso.test.jsx > Acceso y navegación > Header ejecuta cierre de sesión 10ms
+ ✓ tests/frontend/modulos.test.jsx > CRUD local de Servicios > agrega un registro con identificador 33ms
+ ✓ tests/frontend/modulos.test.jsx > CRUD local de Servicios > actualiza conservando el identificador 43ms
+ ✓ tests/frontend/modulos.test.jsx > CRUD local de Citas > agrega un registro con identificador 26ms
+ ✓ tests/frontend/acceso.test.jsx > Acceso y navegación > Sidebar navega al módulo solicitado 48ms
+ ✓ tests/frontend/acceso.test.jsx > Usuarios con API aislada > solo ofrece acciones sobre la cuenta propia a un usuario 34ms
+ ✓ tests/frontend/acceso.test.jsx > Usuarios con API aislada > ofrece acciones sobre todas las cuentas a un administrador 18ms
+ ✓ tests/frontend/acceso.test.jsx > Usuarios con API aislada > edita nombre propio y actualiza la cabecera mediante callback 26ms
+ ✓ tests/frontend/modulos.test.jsx > CRUD local de Citas > actualiza conservando el identificador 36ms
+ ✓ tests/frontend/modulos.test.jsx > CRUD local de Productos > agrega un registro con identificador 16ms
+ ✓ tests/frontend/modulos.test.jsx > CRUD local de Productos > actualiza conservando el identificador 20ms
+ ✓ tests/frontend/modulos.test.jsx > CRUD local de Ventas y pagos > agrega un registro con identificador 13ms
+ ✓ tests/frontend/modulos.test.jsx > CRUD local de Ventas y pagos > actualiza conservando el identificador 16ms
+ ✓ tests/frontend/modulos.test.jsx > Indicadores y tablas > Dashboard permite navegar a Citas 27ms
+ ✓ tests/frontend/modulos.test.jsx > Indicadores y tablas > Reportes muestra productos que requieren reposición 10ms
+ ✓ tests/frontend/modulos.test.jsx > Indicadores y tablas > tabla vacía informa la ausencia de registros 2ms
+ ✓ tests/frontend/cliente-api.test.js > adjunta el token Bearer a las solicitudes 3ms
+ ✓ tests/frontend/cliente-api.test.js > elimina la sesión y avisa al recibir 401 2ms
+
+ Test Files  6 passed (6)
+      Tests  65 passed (65)
+   Start at  19:00:07
+   Duration  2.91s (transform 293ms, setup 0ms, collect 876ms, tests 1.17s, environment 1.35s, prepare 485ms)
+
+JSON report written to /workspace/scratch/7e31305c89a1/revision_final/proyecto/estilo-belleza-react-main/tests/resultados.json
