@@ -1,0 +1,341 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "API Estilo y Belleza",
+    "collectionId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+    "dateExported": "2026-12-05T21:12:23.798Z",
+    "version": "1.4",
+    "folders": [
+        {
+            "_id": "644024ff-2335-4b0f-a613-4e3e8fd8b1ab",
+            "name": "Auth",
+            "containerId": "",
+            "created": "2026-12-05T18:02:57.492Z",
+            "sortNum": 20000
+        },
+        {
+            "_id": "989cbb56-52be-4943-8dec-23c231ba08cd",
+            "name": "Usuarios",
+            "containerId": "",
+            "created": "2026-12-05T18:03:12.984Z",
+            "sortNum": 30000
+        },
+        {
+            "_id": "c9989d91-9146-4e62-bb6b-517994b4a336",
+            "name": "Pruebas negativas",
+            "containerId": "",
+            "created": "2026-12-05T18:03:25.828Z",
+            "sortNum": 40000
+        }
+    ],
+    "requests": [
+        {
+            "_id": "cd36c704-c361-4757-b999-342349bc017a",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "644024ff-2335-4b0f-a613-4e3e8fd8b1ab",
+            "name": "01 Registro",
+            "url": "{{base}}/api/auth/register",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2026-12-05T18:08:56.397Z",
+            "modified": "2026-12-05T18:08:56.397Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"nombre\": \"Usuario Estilo Belleza\",",
+                    "  \"email\": \"{{email_prueba}}\",",
+                    "  \"password\": \"{{password_prueba}}\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "25a811aa-8ef1-4c30-85cb-e8a129817ddc",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "644024ff-2335-4b0f-a613-4e3e8fd8b1ab",
+            "name": "02 Login",
+            "url": "{{base}}/api/auth/login",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-05T18:10:09.794Z",
+            "modified": "2026-12-05T18:10:09.794Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"email\": \"{{email_prueba}}\",",
+                    "  \"password\": \"{{password_prueba}}\"",
+                    "}"
+                ],
+                "form": []
+            },
+            "tests": [
+                {
+                    "type": "set-env-var",
+                    "custom": "json.token",
+                    "action": "setto",
+                    "value": "{{token}}"
+                }
+            ]
+        },
+        {
+            "_id": "c1b8348f-ccf4-4d0e-9e8d-59f80f62be3f",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "989cbb56-52be-4943-8dec-23c231ba08cd",
+            "name": "04 Listar usuarios",
+            "url": "{{base}}/api/usuarios",
+            "method": "GET",
+            "sortNum": 30000,
+            "created": "2026-12-05T18:11:11.556Z",
+            "modified": "2026-12-05T18:11:11.556Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "860ac040-55a5-4450-85e9-070feb0a046d",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "989cbb56-52be-4943-8dec-23c231ba08cd",
+            "name": "03 Mi perfil.",
+            "url": "{{base}}/api/auth/me",
+            "method": "GET",
+            "sortNum": 40000,
+            "created": "2026-12-05T20:47:21.519Z",
+            "modified": "2026-12-05T20:47:21.519Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "c3274047-f5e7-428e-bb12-3b4ad4b88ba5",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "c9989d91-9146-4e62-bb6b-517994b4a336",
+            "name": "01 Correo duplicado.",
+            "url": "{{base}}/api/auth/register",
+            "method": "POST",
+            "sortNum": 50000,
+            "created": "2026-12-05T20:49:31.842Z",
+            "modified": "2026-12-05T20:49:31.842Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"nombre\": \"Usuario Estilo Belleza\",",
+                    "  \"email\": \"{{email_prueba}}\",",
+                    "  \"password\": \"OtraPrueba2026!\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "1ac8f641-ce6e-4262-8adc-f8b5e5f7f860",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "c9989d91-9146-4e62-bb6b-517994b4a336",
+            "name": "02 Contraseña incorrecta.",
+            "url": "{{base}}/api/auth/login",
+            "method": "POST",
+            "sortNum": 60000,
+            "created": "2026-12-05T20:51:20.324Z",
+            "modified": "2026-12-05T20:51:20.324Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"email\": \"{{email_prueba}}\",",
+                    "  \"password\": \"Incorrecta123\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "f3ea592e-cac2-4cff-bf3a-a7e3d815b860",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "c9989d91-9146-4e62-bb6b-517994b4a336",
+            "name": "03 Perfil sin token.",
+            "url": "{{base}}/api/auth/me",
+            "method": "GET",
+            "sortNum": 70000,
+            "created": "2026-12-05T20:53:01.214Z",
+            "modified": "2026-12-05T20:53:01.214Z",
+            "headers": [],
+            "auth": {
+                "type": "none"
+            }
+        },
+        {
+            "_id": "41b924aa-dfa3-434f-acc4-c9e8f8b17f2d",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "c9989d91-9146-4e62-bb6b-517994b4a336",
+            "name": "04 Token inválido.",
+            "url": "{{base}}/api/auth/me",
+            "method": "GET",
+            "sortNum": 80000,
+            "created": "2026-12-05T20:54:39.664Z",
+            "modified": "2026-12-05T20:54:39.665Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "abc.def.ghi"
+            }
+        },
+        {
+            "_id": "7ffd7ea1-103c-4153-b505-4f9bf6b46a5a",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "c9989d91-9146-4e62-bb6b-517994b4a336",
+            "name": "05 Campos vacíos.",
+            "url": "{{base}}/api/auth/register",
+            "method": "POST",
+            "sortNum": 90000,
+            "created": "2026-12-05T20:56:18.286Z",
+            "modified": "2026-12-05T20:56:18.286Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "none"
+            }
+        },
+        {
+            "_id": "78f7b5b4-8a3b-4e2e-986a-da44fdda7117",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "c9989d91-9146-4e62-bb6b-517994b4a336",
+            "name": "06 Contraseña corta.",
+            "url": "{{base}}/api/auth/register",
+            "method": "POST",
+            "sortNum": 100000,
+            "created": "2026-12-05T20:58:02.663Z",
+            "modified": "2026-12-05T20:58:02.663Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"nombre\": \"Usuario de prueba\",",
+                    "  \"email\": \"clavecorta@example.com\",",
+                    "  \"password\": \"123\"",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "none"
+            }
+        },
+        {
+            "_id": "9ea9a00e-f85b-4212-9ea5-4b1224b48302",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "c9989d91-9146-4e62-bb6b-517994b4a336",
+            "name": "07 Correo inválido.",
+            "url": "{{base}}/api/auth/register",
+            "method": "POST",
+            "sortNum": 110000,
+            "created": "2026-12-05T20:59:23.181Z",
+            "modified": "2026-12-05T20:59:23.181Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"nombre\": \"Usuario de prueba\",",
+                    "  \"email\": \"correo_invalido\",",
+                    "  \"password\": \"PruebaCorreo2026!\"",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "none"
+            }
+        },
+        {
+            "_id": "01d8a9e7-44f0-4be7-a041-3110bff3667f",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "c9989d91-9146-4e62-bb6b-517994b4a336",
+            "name": "08 Listado sin token",
+            "url": "{{base}}/api/usuarios",
+            "method": "GET",
+            "sortNum": 120000,
+            "created": "2026-12-05T21:01:03.659Z",
+            "modified": "2026-12-05T21:01:03.660Z",
+            "headers": [],
+            "auth": {
+                "type": "none"
+            }
+        },
+        {
+            "_id": "76ddf5e7-f418-4e82-bd65-329be1744be9",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "",
+            "name": "05 Healthcheck.",
+            "url": "{{base}}/api/health",
+            "method": "GET",
+            "sortNum": 130000,
+            "created": "2026-12-05T21:05:12.685Z",
+            "modified": "2026-12-05T21:05:12.685Z",
+            "headers": [],
+            "auth": {
+                "type": "none"
+            }
+        },
+        {
+            "_id": "681120e6-666d-49d9-b32f-3945a1477428",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "c9989d91-9146-4e62-bb6b-517994b4a336",
+            "name": "09 JSON inválido",
+            "url": "{{base}}/api/auth/register",
+            "method": "POST",
+            "sortNum": 140000,
+            "created": "2026-12-05T21:06:56.504Z",
+            "modified": "2026-12-05T21:06:56.504Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "text",
+                "raw": [
+                    "{nombre:"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "none"
+            }
+        },
+        {
+            "_id": "48994608-f6d0-49dd-bd8e-46874f24efe4",
+            "colId": "b3ce7f4b-4b9c-42c0-81ae-938b41856392",
+            "containerId": "c9989d91-9146-4e62-bb6b-517994b4a336",
+            "name": "10 Token expirado",
+            "url": "{{base}}/api/auth/me",
+            "method": "GET",
+            "sortNum": 150000,
+            "created": "2026-12-05T21:09:20.227Z",
+            "modified": "2026-12-05T21:09:20.227Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token_expirado}}"
+            }
+        }
+    ],
+    "ref": "7qwJKU_VPY6vkmkH0Nzkr10ZV7L9_V8zkWbukX2V2ROQxoN2BL3TUKAkb0fmDFP4Q4cQm4Ikz4vTrjJSmehhHw"
+}

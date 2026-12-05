@@ -1,0 +1,30 @@
+{
+    "clientName": "Thunder Client",
+    "environmentName": "desarrollo-local",
+    "environmentId": "3289c77d-ed8e-494d-ae67-080bdff4f892",
+    "dateExported": "2026-12-05T21:16:10.659Z",
+    "version": "1.2",
+    "variables": [
+        {
+            "name": "base",
+            "value": "http://localhost:3000"
+        },
+        {
+            "name": "token",
+            "value": ""
+        },
+        {
+            "name": "email_prueba",
+            "value": ""
+        },
+        {
+            "name": "password_prueba",
+            "value": ""
+        },
+        {
+            "name": "token_expirado",
+            "value": ""
+        }
+    ],
+    "ref": "6MJyjar3At1lbu794m5F-0vCo8asIO5ogNu9aBwUk8_kTC6tMs-nc6a_ds-NtMsL"
+}

@@ -1,0 +1,30 @@
+{
+    "clientName": "Thunder Client",
+    "environmentName": "railway",
+    "environmentId": "bf9a791d-fecd-4b2e-913d-4505e6e6bf6a",
+    "dateExported": "2026-12-05T21:15:25.238Z",
+    "version": "1.2",
+    "variables": [
+        {
+            "name": "base",
+            "value": "https://api-proyecto-estilo-belleza-production.up.railway.app"
+        },
+        {
+            "name": "token",
+            "value": ""
+        },
+        {
+            "name": "email_prueba",
+            "value": ""
+        },
+        {
+            "name": "password_prueba",
+            "value": ""
+        },
+        {
+            "name": "token_expirado",
+            "value": ""
+        }
+    ],
+    "ref": "Nz9fJ1NYWP8pWQ3HjpBv8MllG0RkM3zjakrJ8c3n2H47V857kRQznH7MB4eFXdjC"
+}
